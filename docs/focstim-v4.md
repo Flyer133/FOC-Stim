@@ -10,7 +10,7 @@ Software by Diglet.
 * Wireless communication (Wifi).
 * Small display for diagnostics, knob for volume adjustments.
 * Built-in accelerometer.
-* Optional external sensors for nogasm/edge-o-matic functionality.
+* Optional external sensors for heart rate monitor / sports performance sensor functionality.
 
 # Useful pages
 

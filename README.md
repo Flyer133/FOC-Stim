@@ -1,4 +1,4 @@
-FOC-Stim is a family of next-generation estim devices that generate current-controlled analogue waveforms.
+FOC-Stim is a family of next-generation EMS (Electrical Muscle Stimulation) devices that generate current-controlled analogue waveforms.
 It can be controlled with [Restim](https://github.com/diglet48/restim).
 
 Unlike traditional devices, the FOC-Stim has no channels
