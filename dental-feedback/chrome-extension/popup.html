@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <title>Sondage patient</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      margin: 0; padding: 16px; width: 320px; background: #f6f8fb; color: #0f172a;
+    }
+    h1 { font-size: 15px; margin: 0 0 12px; }
+    label { display: block; font-size: 12px; font-weight: 600; margin: 8px 0 4px; }
+    input { width: 100%; padding: 8px 10px; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 14px; box-sizing: border-box; }
+    input:focus { outline: none; border-color: #0d9488; }
+    .row { display: flex; gap: 8px; margin-top: 12px; }
+    button { flex: 1; padding: 10px; border: 0; border-radius: 8px; font-weight: 600; cursor: pointer; }
+    .primary { background: #0d9488; color: #fff; }
+    .primary:hover { background: #0f766e; }
+    .ghost { background: #e2e8f0; color: #0f172a; }
+    .status { margin-top: 10px; font-size: 12px; min-height: 18px; }
+    .status.ok { color: #047857; }
+    .status.err { color: #b91c1c; }
+    .muted { color: #64748b; font-size: 11px; margin-top: 8px; }
+    a { color: #0d9488; }
+  </style>
+</head>
+<body>
+  <h1>Envoyer un sondage</h1>
+
+  <label for="name">Nom du patient</label>
+  <input id="name" autocomplete="off" />
+
+  <label for="phone">Téléphone</label>
+  <input id="phone" inputmode="tel" autocomplete="off" placeholder="06 12 34 56 78 ou +33…" />
+
+  <label for="practitioner">Praticien (optionnel)</label>
+  <input id="practitioner" autocomplete="off" />
+
+  <div class="row">
+    <button id="scrape" class="ghost">Auto-remplir</button>
+    <button id="send" class="primary">Envoyer</button>
+  </div>
+
+  <div id="status" class="status"></div>
+  <p class="muted">Pas encore configuré ? <a href="#" id="open-options">Ouvrir les options</a></p>
+
+  <script src="popup.js"></script>
+</body>
+</html>

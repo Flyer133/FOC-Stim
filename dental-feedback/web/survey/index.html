@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex" />
+  <title>Votre avis nous intéresse</title>
+  <link rel="stylesheet" href="/shared/style.css" />
+  <style>
+    body { display: flex; min-height: 100vh; align-items: center; justify-content: center; padding: 20px; }
+    .wrap { width: 100%; max-width: 560px; }
+    h1 { margin: 0 0 4px; font-size: 24px; }
+    h2 { font-size: 20px; margin: 0 0 12px; }
+    .nps-grid {
+      display: grid;
+      grid-template-columns: repeat(11, 1fr);
+      gap: 6px;
+      margin-top: 16px;
+    }
+    .nps-grid button {
+      padding: 14px 0;
+      background: #f1f5f9;
+      color: var(--text);
+      border-radius: 10px;
+      font-weight: 700;
+    }
+    .nps-grid button:hover { background: #e2e8f0; }
+    .nps-grid button.selected { background: var(--primary); color: #fff; }
+    .scale-labels { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); margin-top: 6px; }
+    .stars { display: flex; gap: 6px; }
+    .stars button {
+      flex: 1;
+      background: #f1f5f9;
+      color: var(--text);
+      padding: 12px 0;
+      font-size: 18px;
+    }
+    .stars button.selected { background: var(--warn); color: #fff; }
+    .checks { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .checks label {
+      display: flex; align-items: center; gap: 8px;
+      padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; cursor: pointer;
+      background: #fff;
+    }
+    .checks label.active { border-color: var(--primary); background: rgba(13, 148, 136, 0.06); }
+    .checks input { width: auto; }
+    .field-label { font-weight: 600; margin-bottom: 6px; display: block; }
+    .actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 18px; }
+    .hero { text-align: center; padding: 24px 0 8px; }
+    .hero .emoji { font-size: 56px; }
+    .progress { height: 4px; background: #e2e8f0; border-radius: 999px; overflow: hidden; margin-bottom: 18px; }
+    .progress > div { height: 100%; background: var(--primary); transition: width 0.3s; }
+    @media (max-width: 480px) {
+      .nps-grid { grid-template-columns: repeat(6, 1fr); }
+      .checks { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div id="app" class="card stack" aria-live="polite"></div>
+  </div>
+  <script src="/survey/app.js"></script>
+</body>
+</html>
